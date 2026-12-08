@@ -59,13 +59,13 @@ function stat(label,value){return `<div class="stat"><strong>${esc(value)}</stro
 function empty(msg){return `<div class="empty">${esc(msg)}</div>`}
 function renderHome(){setNav('home');const n=(publicData.members||[]).filter(m=>m.active);const hasSchedule=publicData.settings?.weekdays?.length||publicData.settings?.extraDates?.length;
 $('#main').innerHTML=`<div class="eyebrow">Câu lạc bộ bóng chuyền hơi</div><h1 class="headline">Đi tập là vui 🏐</h1>
-<p class="subline">Agribank Chi nhánh Vĩnh Phúc · Điểm danh bằng khuôn mặt, không cần tài khoản.</p>
+<p class="subline">Agribank Chi nhánh Vĩnh Phúc · Điểm danh bằng khuôn mặt</p>
 <section class="hero"><span class="hero-kicker">📍 Điểm tập đã cố định</span><h2>Đúng mặt • Đúng sân</h2><p>Chỉ ghi nhận khi nhận đúng khuôn mặt và vị trí GPS cách điểm tập không quá <b>100 mét</b>.</p></section>
 <section class="scan-card"><div class="scan-orbit"><div class="scan-center"><svg class="face-icon" viewBox="0 0 110 110" aria-hidden="true"><rect x="8" y="8" width="94" height="94" rx="26" stroke-dasharray="9 8"/><path d="M37 43q7-7 14 0M64 43q7-7 14 0M55 46v13l-6 3M39 75q16 13 32 0"/><path d="M18 30V19h12M80 19h11v11M18 80v11h12M80 91h11V80"/></svg></div></div><h2 class="scan-title">Điểm danh khuôn mặt</h2><p class="scan-desc">Đưa mặt vào khung camera trước. Hệ thống sẽ đối chiếu ảnh đã đăng ký và kiểm tra GPS tại sân tập.</p><button class="primary wide" data-action="scan">📷 BẬT CAMERA & ĐIỂM DANH</button></section>
 <div class="chip-row"><span class="chip">📍 21.302615, 105.624499</span><span class="chip">🎯 Bán kính 100 m</span></div>
 <div class="section-head"><h3>Thành viên đội bóng</h3><span class="tiny">${n.length} người</span></div>
 <div class="members-scroll">${n.map(m=>`<div class="person-pill"><div class="avatar-emoji">${esc(m.icon||'🏐')}</div><small>${esc(m.name)}</small></div>`).join('')}</div>
-${CLOUD?'':`<div class="notice">🧪 <b>Bản thử trên trình duyệt.</b> Dữ liệu chỉ lưu ở thiết bị này. Để mọi điện thoại cùng điểm danh và xem chung báo cáo cần triển khai phần Supabase trong gói đầy đủ.</div>`}
+${CLOUD?'':`<div class="notice">🧪 <b>Cùng mang Cup về cho Agribank chi nhánh Vĩnh Phúc.</div>`}
 ${!hasSchedule?'<div class="warn-banner">⚠️ Quản trị chưa thiết lập ngày tập. Sẽ chưa phát sinh ngày vắng hoặc tiền phạt tự động.</div>':''}
 <div class="footer-note">Chạm <b>Báo cáo</b> để xem tổng hợp thành viên, ngày vắng và tiền phải đóng.</div>`;
 }
