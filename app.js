@@ -65,7 +65,7 @@ $('#main').innerHTML=`<div class="eyebrow">Câu lạc bộ bóng chuyền hơi</
 <div class="chip-row"><span class="chip">📍 21.302615, 105.624499</span><span class="chip">🎯 Bán kính 100 m</span></div>
 <div class="section-head"><h3>Thành viên đội bóng</h3><span class="tiny">${n.length} người</span></div>
 <div class="members-scroll">${n.map(m=>`<div class="person-pill"><div class="avatar-emoji">${esc(m.icon||'🏐')}</div><small>${esc(m.name)}</small></div>`).join('')}</div>
-${CLOUD?'':`<div class="notice">🧪 <b>Bản thử trên trình duyệt.</b> Dữ liệu chỉ lưu ở thiết bị này. Để mọi điện thoại cùng điểm danh và xem chung báo cáo cần triển khai phần Supabase trong gói đầy đủ.</div>`}
+${CLOUD?'':`<div class="notice">🧪 <b>Mang Cup toàn quốc về cho Agribank chi nhánh Vĩnh Phúc.</div>`}
 ${!hasSchedule?'<div class="warn-banner">⚠️ Quản trị chưa thiết lập ngày tập. Sẽ chưa phát sinh ngày vắng hoặc tiền phạt tự động.</div>':''}
 <div class="footer-note">Chạm <b>Báo cáo</b> để xem tổng hợp thành viên, ngày vắng và tiền phải đóng.</div>`;
 }
